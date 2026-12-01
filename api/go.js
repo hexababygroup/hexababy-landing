@@ -6,7 +6,7 @@
 
 // Harus sama dengan short_link_reserved() di database dan app/link/reserved.ts di Owner Portal.
 const RESERVED = new Set([
-  'index', 'indexold', 'kalender', 'kalender-july', 'kalender-june', 'marketplace',
+  'index', 'indexold', 'kalender', 'kalender-july', 'kalender-june', 'kalender_july', 'kalender_june', 'marketplace',
   'admin', 'api', 'login', 'logout', 'shop', 'owner', 'app', 'www', 'go', 'link', 'links',
   'favicon-ico', 'robots-txt', 'sitemap-xml', '404', '500',
 ]);
@@ -88,7 +88,7 @@ module.exports = async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store, max-age=0');
   const slug = String(firstQuery(req.query && req.query.slug) || '').trim().toLowerCase();
 
-  if (!/^[a-z0-9-]{2,40}$/.test(slug) || RESERVED.has(slug)) {
+  if (!/^[a-z0-9_-]{2,40}$/.test(slug) || RESERVED.has(slug)) {
     res.statusCode = 404;
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
     return res.end(NOT_FOUND);
