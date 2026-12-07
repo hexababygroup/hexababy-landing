@@ -9,6 +9,7 @@ const RESERVED = new Set([
   'index', 'indexold', 'kalender', 'kalender-july', 'kalender-june', 'kalender_july', 'kalender_june', 'marketplace',
   'admin', 'api', 'login', 'logout', 'shop', 'owner', 'app', 'www', 'go', 'link', 'links',
   'favicon-ico', 'robots-txt', 'sitemap-xml', '404', '500',
+  'nabung', 'reseller', 'dropship', 'partners', 'img',
 ]);
 
 function header(req, name) {
