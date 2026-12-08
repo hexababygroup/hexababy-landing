@@ -10,6 +10,7 @@ const RESERVED = new Set([
   'admin', 'api', 'login', 'logout', 'shop', 'owner', 'app', 'www', 'go', 'link', 'links',
   'favicon-ico', 'robots-txt', 'sitemap-xml', '404', '500',
   'nabung', 'reseller', 'dropship', 'partners', 'img',
+  'alur', 'balance-track',
 ]);
 
 function header(req, name) {
