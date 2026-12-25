@@ -3,6 +3,33 @@
   "regions": [
     "sin1"
   ],
+  "redirects": [
+    {
+      "source": "/features",
+      "destination": "/app",
+      "permanent": true
+    },
+    {
+      "source": "/panduan",
+      "destination": "/app",
+      "permanent": true
+    },
+    {
+      "source": "/indexold",
+      "destination": "/app",
+      "permanent": true
+    },
+    {
+      "source": "/kalender_june",
+      "destination": "/kalender",
+      "permanent": true
+    },
+    {
+      "source": "/kalender_july",
+      "destination": "/kalender",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/:slug([A-Za-z0-9_-]+)",
