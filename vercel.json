@@ -5,6 +5,11 @@
   ],
   "redirects": [
     {
+      "source": "/ide-main",
+      "destination": "/ide-main/6-12-bulan",
+      "permanent": false
+    },
+    {
       "source": "/features",
       "destination": "/app",
       "permanent": true
